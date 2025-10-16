@@ -15,6 +15,17 @@ def get_numbers():
 
     return numbers
 
+def mutiply_numbers(numbers):
+    '''
+    Multiply all numbers in a list
+    '''
+    result = 1
+    for number in numbers:
+     
+       result *= number  # result = result * number
+    
+    return result
+
 def add_numbers(numbers):
     '''
     Add all numbers in a list
@@ -47,7 +58,8 @@ def main():
     print(f"\n Result: {'+'.join(map(str, numbers))}= {result}")
 
    elif choice =='2':
-    print("Multipication feature by Gift coming soon")
+    result = mutiply_numbers(numbers)
+    print(f"\n Result: {' x '.join(map(str, numbers))} = {result}")
 
    else:
     print("Invalid choice. Please select 1 or 2")
