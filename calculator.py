@@ -13,7 +13,24 @@ def get_numbers():
         except ValueError:
             print("Invalid input. Pleas input a valid number")
 
-    return get_numbers
+    return numbers
+
+def mutiply_numbers(numbers):
+    '''
+    Multiply all numbers in a list
+    '''
+    result = 1
+    for number in numbers:
+     
+       result *= number  # result = result * number
+    
+    return result
+
+def add_numbers(numbers):
+    '''
+    Add all numbers in a list
+    '''
+    return sum(numbers)
 
 def main():
    '''
@@ -29,20 +46,22 @@ def main():
        print("No numbers entered. Exiting!")
        return
    
-print("f\n You entered: {numbers}")
-print("\nWhat option would you like to perform?\n")
-print("1 - Add")
-print("2 - Multiply")
+   print(f"\n You entered: {numbers}")
+   print("\nWhat option would you like to perform?\n")
+   print("1 - Add")
+   print("2 - Multiply")
     
-choice = input("Enter your choice 1 or 2: ").strip()
+   choice = input("Enter your choice 1 or 2: ").strip()
 
-if choice == '1':
-    print("Addition feature by Francis coming soon")
+   if choice == '1':
+    result = add_numbers(numbers)
+    print(f"\n Result: {'+'.join(map(str, numbers))}= {result}")
 
-elif choice ==2:
-    print("Multipication feature by Gift coming soon")
+   elif choice =='2':
+    result = mutiply_numbers(numbers)
+    print(f"\n Result: {' x '.join(map(str, numbers))} = {result}")
 
-else:
+   else:
     print("Invalid choice. Please select 1 or 2")
 
 if __name__ == "__main__":
